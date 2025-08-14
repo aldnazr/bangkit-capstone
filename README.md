@@ -27,8 +27,8 @@ The goal of Blendidt is to simplify the decision-making process for users when c
 # Preview
 
 <div style="display: flex; justify-content: center; gap: 10px;">
-  <img src="https://raw.githubusercontent.com/aldnazr/blendit-capstone-project/refs/heads/main/preview/1.png" style="width:270px"/>
-  <img src="https://raw.githubusercontent.com/aldnazr/blendit-capstone-project/refs/heads/main/preview/2.png" style="width:270px"/>
-  <img src="https://raw.githubusercontent.com/aldnazr/blendit-capstone-project/refs/heads/main/preview/3.png" style="width:270px"/>
+  <img src="https://raw.githubusercontent.com/aldnazr/bangkit-capstone/refs/heads/main/preview/1.png" style="width:270px"/>
+  <img src="https://raw.githubusercontent.com/aldnazr/bangkit-capstone/refs/heads/main/preview/2.png" style="width:270px"/>
+  <img src="https://raw.githubusercontent.com/aldnazr/bangkit-capstone/refs/heads/main/preview/3.png" style="width:270px"/>
 </div>
 
